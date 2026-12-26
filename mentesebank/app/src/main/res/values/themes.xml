@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_background">#F2F0F5</color>
+    <color name="aubergine">#43203F</color>
+    <color name="brass">#E5B64A</color>
+
+    <style name="Theme.Mentesebank" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Menteşebank</string>
+    <string name="slogan">Katlansa da kopmaz.</string>
+    <string name="back">Geri</string>
+
+    <string name="total_balance">Toplam bakiye</string>
+    <string name="account_everyday">Günlük hesap</string>
+    <string name="account_savings">Birikim hesabı</string>
+    <string name="account_household">Ev hesabı</string>
+    <string name="pick_account">Hareketlerini görmek için bir hesap seç.</string>
+    <string name="unresolved_title">Bir transferin sonucu henüz belli değil</string>
+    <string name="unresolved_action">Durumunu sorgula</string>
+
+    <string name="balance">Bakiye</string>
+    <string name="send_money">Para gönder</string>
+    <string name="activity">Hareketler</string>
+
+    <string name="transfer_title">Para gönder</string>
+    <string name="from_account">%1$s, kullanılabilir bakiye %2$s</string>
+    <string name="recipient">Alıcı</string>
+    <string name="recipient_missing">Paranın kime gideceğini seç.</string>
+    <string name="amount">Tutar</string>
+    <string name="amount_hint">Örnek: 1250,50</string>
+    <string name="amount_missing">Sıfırdan büyük bir tutar gir.</string>
+    <string name="amount_too_high">Bu tutar hesap bakiyesinden yüksek.</string>
+    <string name="note">Açıklama (isteğe bağlı)</string>
+    <string name="continue_to_code">Devam et</string>
+    <string name="form_offline">Bankaya ulaşılamadı. Hiçbir şey gönderilmedi. Tekrar dene.</string>
+    <string name="form_refused">Banka bu transferi kabul etmedi. Tutarı kontrol et.</string>
+
+    <string name="verify_title">Transferi onayla</string>
+    <string name="result_title">Transfer</string>
+    <string name="to_recipient">Alıcı: %1$s</string>
+    <string name="sms_sender">Menteşebank’tan demo SMS</string>
+    <string name="sms_body">Onay kodun: %1$s</string>
+    <string name="enter_code">6 haneli kodu gir</string>
+    <string name="code_expires_in">Kodun süresi: %1$s</string>
+    <string name="code_expired">Bu kodun süresi doldu. Devam etmek için yeni kod iste.</string>
+    <string name="send_new_code">Yeni kod gönder</string>
+    <string name="confirm_send">%1$s gönder</string>
+    <plurals name="wrong_code">
+        <item quantity="one">Kod yanlış. %1$d deneme hakkın kaldı.</item>
+        <item quantity="other">Kod yanlış. %1$d deneme hakkın kaldı.</item>
+    </plurals>
+    <string name="never_arrived">Onayın bankaya ulaşmadı ve para gönderilmedi. Yeniden gönderebilirsin.</string>
+    <string name="could_not_resend">Yeni kod için bankaya ulaşılamadı. Tekrar dene.</string>
+    <string name="checking">Transferin durumu bankaya soruluyor</string>
+    <string name="sending">Para gönderiliyor</string>
+    <string name="sending_hint">Telefonunu katlayabilirsin. Transfer devam eder.</string>
+    <string name="unknown_title">Sonuç henüz belli değil</string>
+    <string name="unknown_body">Banka yanıt vermeden bağlantı koptu. Para yola çıkmış olabilir, bu yüzden yeniden gönderme. Sonucu bankaya soracağız.</string>
+    <string name="unknown_checking">Bankaya soruluyor</string>
+    <string name="check_status">Durumu sorgula</string>
+    <string name="completed_title">Para gönderildi</string>
+    <string name="reference">Referans</string>
+    <string name="date">Tarih</string>
+    <string name="done">Tamam</string>
+    <string name="failed_title">Para gönderilmedi</string>
+    <string name="failed_funds">Hesap bakiyesi bu transfer için yetersiz.</string>
+    <string name="failed_attempts">Kod üç kez yanlış girildiği için banka bu transferi iptal etti.</string>
+    <string name="failed_declined">Banka bu transferi reddetti. Bakiyen değişmedi.</string>
+    <string name="failed_missing">Bankada böyle bir transfer kaydı yok. Bakiyen değişmedi.</string>
+
+    <string name="demo_menu">Demo ayarları</string>
+    <string name="demo_title">Sıradaki transfere ne olsun?</string>
+    <string name="demo_body">Bu banka hayalidir ve gerçek para hareket etmez. Denemek için bir bağlantı sorunu seç.</string>
+    <string name="scenario_normal">Her şey yolunda</string>
+    <string name="scenario_slow">Banka yavaş</string>
+    <string name="scenario_slow_hint">8 saniye sürer. Telefonu katlamak için yeterli.</string>
+    <string name="scenario_answer_lost">Yanıt kaybolsun</string>
+    <string name="scenario_answer_lost_hint">Para gider, ama uygulama bunu öğrenemez.</string>
+    <string name="scenario_request_lost">İstek kaybolsun</string>
+    <string name="scenario_request_lost_hint">Onay bankaya hiç ulaşmaz.</string>
+    <string name="scenario_declined">Banka reddetsin</string>
+</resources>
